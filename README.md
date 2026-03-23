@@ -1,10 +1,10 @@
-# SNSX-IMMERSIVE-X 🎮✨
+# SNSX IMMERSIVE-X STAGE I
 
-## Complete Technical Documentation & Developer Guide
+## Technical Documentation & Developer Guide
 
 ---
 
-# 📋 Table of Contents
+# Table of Contents
 
 1. [Project Overview](#project-overview)
 2. [Developer Information](#developer-information)
@@ -24,36 +24,36 @@
 
 ---
 
-# 🎯 Project Overview
+# Project Overview
 
 **SNSX-IMMERSIVE-X** is a next-generation motion-controlled gaming system that uses computer vision (CV) and artificial intelligence (AI) to create an immersive gaming experience. Instead of using traditional controllers, this system uses your **body movements** and **hand gestures** captured through a camera to control game characters!
 
-## 🌟 Key Features
+## Key Features
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    SNSX-IMMERSIVE-X                          │
+│                    SNSX IMMERSIVE-X                         │
 ├─────────────────────────────────────────────────────────────┤
-│  🎥 Real-time Body Tracking    │  🤖 Adaptive AI Enemies    │
-│  ✋ Hand Gesture Recognition   │  🎨 Dynamic Rendering      │
-│  🏃 Motion-based Locomotion    │  🔒 Privacy-First Design   │
-│  ⚔️ Gesture-based Combat       │  📱 Desktop & Web Support  │
-│  🎭 Avatar Mirroring           │  ⚡ Low Latency Pipeline   │
+│     Real-time Body Tracking    │     Adaptive AI Enemies    │
+│     Hand Gesture Recognition   │     Dynamic Rendering      │
+│     Motion-based Locomotion    │     Privacy-First Design   │
+│     Gesture-based Combat       │     Desktop & Web Support  │
+│     Avatar Mirroring           │    Low Latency Pipeline    │
 └─────────────────────────────────────────────────────────────┘
 ```
 
-## 🧠 How Does It Work? (Simple Explanation)
+## How Does It Work? (Simple Explanation)
 
 Imagine you're playing a video game, but instead of pressing buttons on a controller, you **move your body**! 
 
-1. **Camera** 📷 → Captures your body movements
-2. **AI Brain** 🧠 → Understands what each movement means
-3. **Game Engine** 🎮 → Converts movements into game actions
-4. **Screen** 🖥️ → Shows your character moving just like you!
+1. **Camera** → Captures your body movements
+2. **AI Brain** → Understands what each movement means
+3. **Game Engine** → Converts movements into game actions
+4. **Screen** → Shows your character moving just like you!
 
 ---
 
-# 👨‍💻 Developer Information
+# Developer Information
 
 ## Development Team
 
@@ -62,15 +62,15 @@ Imagine you're playing a video game, but instead of pressing buttons on a contro
 ║                     DEVELOPMENT TEAM                          ║
 ╠═══════════════════════════════════════════════════════════════╣
 ║                                                               ║
-║  👨‍💻 Lead Developer:        Satya Narayan Sahu                ║
+║     Lead Developer:        Satya Narayan Sahu                 ║
 ║     Role:                  Core Architecture & AI Systems     ║
 ║     Responsibilities:      • Motion Pipeline Design           ║
 ║                            • AI Behavior Trees                ║
 ║                            • Engine Core Development          ║
 ║                            • Performance Optimization         ║
 ║                                                               ║
-║  👩‍💻 Structural Developer:  Tathoi Mondal                      ║
-║     Role:                  System Structure & Integration     ║
+║     Structural Developer:  Tathoi Mondal                      ║
+║     Role:                  Planned Structure                  ║
 ║     Responsibilities:      • Module Architecture              ║
 ║                            • Code Organization                ║
 ║                            • Testing Framework                ║
@@ -88,7 +88,7 @@ Imagine you're playing a video game, but instead of pressing buttons on a contro
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ## High-Level Architecture Diagram
 
@@ -145,7 +145,7 @@ Imagine you're playing a video game, but instead of pressing buttons on a contro
 
 ## Layered Architecture Explained
 
-### Layer 1: Input Layer 👁️
+### Layer 1: Input Layer 
 This layer captures raw data from the camera and runs AI models to detect body parts.
 
 ```javascript
@@ -157,7 +157,7 @@ Camera (Video) → MediaPipe Models → Raw Landmarks
    30-60 FPS       Detection          (x, y, z coords)
 ```
 
-### Layer 2: Motion Intelligence Layer 🧠
+### Layer 2: Motion Intelligence Layer
 This layer smooths out the noisy data from cameras and predicts movements.
 
 ```javascript
@@ -168,7 +168,7 @@ Raw Landmarks → Kalman Filter → Temporal Smoother → Stable Points
   Noisy Data    Remove Jitter     Smooth Motion    Clean Output
 ```
 
-### Layer 3: Gameplay Translation Layer 🎮
+### Layer 3: Gameplay Translation Layer
 This converts stable body positions into game actions like walking, shooting, etc.
 
 ```javascript
@@ -180,7 +180,7 @@ Body Position   Recognize        Walk/Run/Jump
                Gestures         Fire/Reload/Melee
 ```
 
-### Layer 4: AI World Layer 🤖
+### Layer 4: AI World Layer
 This controls NPC behavior, difficulty scaling, and world events.
 
 ```javascript
@@ -192,7 +192,7 @@ Combat Stats    Calculate        Decide NPC       Move/Attack/
                Difficulty        Actions          Take Cover
 ```
 
-### Layer 5: Rendering Layer 🎨
+### Layer 5: Rendering Layer
 This draws everything on screen with proper lighting, shadows, and effects.
 
 ```javascript
@@ -206,39 +206,39 @@ NPC/Player     Select Quality   Draw Meshes    Beautiful
 
 ---
 
-# 🔧 Core Technologies
+# Core Technologies
 
 ## Technology Stack
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    TECHNOLOGY STACK                           │
+│                    TECHNOLOGY STACK                         |
 ├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│  📦 RUNTIME ENVIRONMENT                                       │
+│                                                             │
+│    RUNTIME ENVIRONMENT                                       │
 │     ├── Node.js (Backend/Build)                              │
 │     ├── Electron (Desktop App)                               │
 │     └── Modern Browser (Web App)                             │
-│                                                               │
-│  🎨 RENDERING                                                 │
+│                                                              |
+│    RENDERING                                                 │
 │     ├── Three.js (3D Graphics)                               │
 │     ├── WebGPU (Modern GPU API)                              │
 │     └── WebGL2 (Fallback)                                    │
-│                                                               │
-│  👁️ COMPUTER VISION                                          │
+│                                                              │
+│     COMPUTER VISION                                          │
 │     ├── MediaPipe Tasks Vision                               │
 │     ├── Pose Landmarker (Body Tracking)                      │
 │     ├── Hand Landmarker (Hand Tracking)                      │
 │     └── Face Landmarker (Head Orientation)                   │
-│                                                               │
-│  🛠️ BUILD TOOLS                                              │
+│                                                              │
+│     BUILD TOOLS                                              │
 │     ├── Vite (Fast Build & Dev Server)                       │
 │     ├── ES Modules (Modern JS Modules)                       │
 │     └── Bash Scripts (Automation)                            │
-│                                                               │
-│  🧪 TESTING                                                   │
+│                                                              │
+│    TESTING                                                   │
 │     └── Node.js Built-in Test Runner                         │
-│                                                               │
+│                                                              │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -262,7 +262,7 @@ NPC/Player     Select Quality   Draw Meshes    Beautiful
 
 ---
 
-# 🎥 Motion Tracking Pipeline
+# Motion Tracking Pipeline
 
 The motion tracking pipeline is the **heart** of our system. It takes raw camera data and converts it into smooth, stable body position data.
 
@@ -371,7 +371,7 @@ We track **17 body joints** for full-body motion capture:
                 └─────────┘ └───────────┘
 ```
 
-## Kalman Filter Algorithm 📊
+## Kalman Filter Algorithm 
 
 The Kalman Filter is a mathematical algorithm that helps us get **accurate measurements** from **noisy sensor data**.
 
@@ -465,7 +465,7 @@ Example:
   Result: estimate = 0.509 (more accurate!)
 ```
 
-## One Euro Filter Algorithm 🎯
+## One Euro Filter Algorithm 
 
 The One Euro Filter is an **adaptive filter** that adjusts its smoothing based on how fast you're moving:
 
@@ -555,7 +555,7 @@ Fast Movement (speed > 2.0):
   └────────────────────────────────────┘
 ```
 
-## Stable Joint Tracker 🎯
+## Stable Joint Tracker 
 
 The Stable Joint Tracker combines all filters to provide stable, reliable joint positions:
 
@@ -657,7 +657,7 @@ Stable Joint Position (Clean!)
 
 ---
 
-# ✋ Gesture Recognition Engine
+# Gesture Recognition Engine
 
 The Gesture Engine converts stable body positions into **game actions** like walking, running, shooting, and more!
 
@@ -945,7 +945,7 @@ function computeKneeBend(body) {
 
 ---
 
-# 🤖 AI & NPC Director System
+# AI & NPC Director System
 
 The AI system controls how non-player characters (NPCs) behave in the game world. It uses **Behavior Trees** for decision making and **Adaptive Difficulty** to keep the game challenging.
 
@@ -1289,12 +1289,12 @@ Squad Formation:
 │ Fire  │  │Attack │  │Assault│
 └───────┘  └───────┘  └───────┘
 
-Civilian: 🏃 → Running to safe zone
+Civilian: → Running to safe zone
 ```
 
 ---
 
-# 🎭 Avatar Retargeting System
+# Avatar Retargeting System
 
 The retargeting system maps your body movements onto a 3D character model.
 
@@ -1447,7 +1447,7 @@ Fully Bent (reach = 0.2):
 
 ---
 
-# 🎨 Rendering Architecture
+# Rendering Architecture
 
 The rendering system supports multiple quality levels for different hardware.
 
@@ -1557,7 +1557,7 @@ export function detectBrowserCapabilities() {
 
 ---
 
-# 📦 Installation & Setup
+# Installation & Setup
 
 ## Prerequisites
 
@@ -1566,17 +1566,17 @@ export function detectBrowserCapabilities() {
 │                    PREREQUISITES                             │
 ├─────────────────────────────────────────────────────────────┤
 │                                                               │
-│  ✅ Node.js (v18 or higher)                                 │
+│    Node.js (v18 or higher)                                 │
 │     Download: https://nodejs.org                            │
 │                                                               │
-│  ✅ npm (comes with Node.js)                                │
+│    npm (comes with Node.js)                                │
 │                                                               │
-│  ✅ Git                                                     │
+│    Git                                                     │
 │     Download: https://git-scm.com                           │
 │                                                               │
-│  ✅ Modern Browser (Chrome/Edge/Firefox/Safari)             │
+│    Modern Browser (Chrome/Edge/Firefox/Safari)             │
 │                                                               │
-│  ✅ Webcam (for motion tracking)                            │
+│   Webcam (for motion tracking)                            │
 │                                                               │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -1624,31 +1624,31 @@ npm run desktop:dev
 
 ```
 snsx-immersive-x/
-├── 📁 desktop/                    # Electron desktop app
+├── desktop/                    # Electron desktop app
 │   ├── main.js                    # Electron main process
 │   └── preload.js                 # Preload scripts
 │
-├── 📁 docs/                       # Documentation
+├── docs/                       # Documentation
 │   ├── architecture.md            # System architecture
 │   └── deployment.md              # Deployment guide
 │
-├── 📁 public/                     # Static assets
+├── public/                     # Static assets
 │   └── models/                    # AI models
 │       ├── face_landmarker.task
 │       ├── hand_landmarker.task
 │       └── pose_landmarker_heavy.task
 │
-├── 📁 scripts/                    # Build scripts
+├── scripts/                    # Build scripts
 │   ├── copy-mediapipe-wasm.mjs
 │   ├── download-models.mjs
 │   └── master-run.sh
 │
-├── 📁 src/                        # Source code
-│   ├── 📁 ai/                     # AI systems
+├── src/                        # Source code
+│   ├── ai/                     # AI systems
 │   │   ├── behavior-tree.js       # Behavior tree implementation
 │   │   └── npc-director.js        # NPC AI controller
 │   │
-│   ├── 📁 app/                    # Application layer
+│   ├── app/                    # Application layer
 │   │   ├── main.js                # App entry point
 │   │   ├── styles.css             # Global styles
 │   │   ├── calibration/           # Calibration system
@@ -1659,33 +1659,33 @@ snsx-immersive-x/
 │   │   ├── ui/                    # UI components
 │   │   └── vision/                # Vision providers
 │   │
-│   ├── 📁 avatar/                 # Avatar system
+│   ├── avatar/                 # Avatar system
 │   │   └── retargeter.js          # Skeletal retargeting
 │   │
-│   ├── 📁 gameplay/               # Gameplay systems
+│   ├── gameplay/               # Gameplay systems
 │   │   └── motion-combat-system.js
 │   │
-│   ├── 📁 motion/                 # Motion processing
+│   ├── motion/                 # Motion processing
 │   │   ├── camera-tracking.js     # Camera capture
 │   │   ├── filters.js             # Signal filters
 │   │   ├── gesture-engine.js      # Gesture recognition
 │   │   └── pipeline.js            # Motion pipeline
 │   │
-│   ├── 📁 rendering/              # Rendering system
+│   ├── rendering/              # Rendering system
 │   │   └── rendering-profiles.js
 │   │
-│   ├── 📁 runtime/                # Engine runtime
+│   ├── runtime/                # Engine runtime
 │   │   └── snsx-engine.js         # Main engine
 │   │
-│   └── 📁 shared/                 # Shared utilities
+│   └── shared/                 # Shared utilities
 │       └── math.js                # Math functions
 │
-├── 📁 tests/                      # Test files
+├── tests/                      # Test files
 │   ├── calibration.test.js
 │   ├── snsx.test.js
 │   └── world-simulation.test.js
 │
-├── 📁 web/                        # Web application
+├── web/                        # Web application
 │   ├── app.js                     # Web app entry
 │   ├── index.html                 # HTML template
 │   └── styles.css                 # Web styles
@@ -1698,7 +1698,7 @@ snsx-immersive-x/
 
 ---
 
-# 💻 Code Deep Dive
+# Code Deep Dive
 
 ## Main Engine (SNSX Engine)
 
@@ -1973,7 +1973,7 @@ export class BrowserCameraTrackingSession {
 
 ---
 
-# 📊 Algorithms & Data Structures
+# Algorithms & Data Structures
 
 ## Math Utilities
 
@@ -2105,11 +2105,11 @@ export function projectScalar(value, min, max) {
 │                    Target: < 30ms total                      │
 ├─────────────────────────────────────────────────────────────┤
 │                                                               │
-│  📷 Camera Read:          6-10 ms    ████                   │
-│  🧠 Model Inference:      8-14 ms    ████████               │
-│  🔧 Smoothing/Gesture:    1-3 ms     ██                     │
-│  🎮 Gameplay/AI Tick:     2-4 ms     ███                    │
-│  🎨 Render Submit:        4-8 ms     █████                  │
+│    Camera Read:          6-10 ms    ████                   │
+│    Model Inference:      8-14 ms    ████████               │
+│    Smoothing/Gesture:    1-3 ms     ██                     │
+│    Gameplay/AI Tick:     2-4 ms     ███                    │
+│    Render Submit:        4-8 ms     █████                  │
 │  ─────────────────────────────────────────────              │
 │  TOTAL:                   21-39 ms   Target: < 30ms        │
 │                                                               │
@@ -2164,7 +2164,7 @@ update(point, timestamp) {
 
 ---
 
-# 🔒 Security & Privacy
+# Security & Privacy
 
 ## Privacy-First Design
 
@@ -2232,7 +2232,7 @@ stop() {
 
 ---
 
-# 🚀 Future Enhancements
+# Future Enhancements
 
 ## Planned Features
 
@@ -2270,7 +2270,7 @@ stop() {
 
 ---
 
-# 📚 Additional Resources
+# Additional Resources
 
 ## Related Documentation
 
@@ -2292,13 +2292,13 @@ stop() {
 
 ---
 
-# 📄 License
+# License
 
-This project is **private** and proprietary. All rights reserved.
+This project is **private** and proprietary. All rights reserved to Satya Narayan Sahu.
 
 ---
 
-# 🙏 Acknowledgments
+# Acknowledgments
 
 Special thanks to:
 
@@ -2309,18 +2309,19 @@ Special thanks to:
 
 ---
 
-# 📞 Contact
+#  Contact
 
-**Developer**: Satya Narayan Sahu  
-**Structural Developer**: Tathoi Mondal  
-**Project**: SNSX-IMMERSIVE-X  
-**Version**: 1.1.0
-
+- **Lead Developer**: Satya Narayan Sahu -> @thesatyaaaaa -> rolexsns@outlook.com 
+- **Structural Developer**: Tathoi Mondal  
+---
+- **Project**: SNSX IMMERSIVE-X STAGE I
+- **Version**: 1.1.0
+- **Team Mail**: snsx.saachindia@proton.me
 ---
 
 <div align="center">
 
-**Made with ❤️ by the SNSX Team**
+**Made with ❤️ by the SNSX Team, SAACH INDIA**
 
 🎮 *Transforming motion into magic* ✨
 

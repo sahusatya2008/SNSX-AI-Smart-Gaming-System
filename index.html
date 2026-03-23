@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SNSX-IMMERSIVE-X</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="masthead panel">
+        <div>
+          <p class="eyebrow">SNSX AI Controlled Real-Time Motion Combat &amp; Survival Engine</p>
+          <h1>SNSX-IMMERSIVE-X</h1>
+          <p class="lead">
+            Full-body camera input, live landmark inference, adaptive AI squads,
+            local-first privacy controls, and a single-player survival combat loop.
+          </p>
+        </div>
+        <div class="status-strip">
+          <div class="status-pill">
+            <span>Session</span>
+            <strong id="session-phase">Idle</strong>
+          </div>
+          <div class="status-pill">
+            <span>Tracking</span>
+            <strong id="provider-mode">Starting</strong>
+          </div>
+          <div class="status-pill">
+            <span>Privacy</span>
+            <strong id="privacy-mode">Local Only</strong>
+          </div>
+          <div class="status-pill">
+            <span>Calibration</span>
+            <strong id="calibration-phase">Not Started</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="experience-grid">
+        <section class="panel camera-panel">
+          <div class="panel-head">
+            <div>
+              <h2>Tracking View</h2>
+              <p>Live camera feed with stabilized landmark and prediction overlay.</p>
+            </div>
+            <div class="control-row">
+              <button id="start-button">Start Session</button>
+              <button id="calibrate-button" class="secondary">Calibrate</button>
+              <button id="stop-button" class="ghost">Stop</button>
+            </div>
+          </div>
+          <div class="stage-frame">
+            <video id="camera-feed" playsinline muted></video>
+            <canvas id="overlay-layer"></canvas>
+            <div class="live-indicator">
+              <span class="dot"></span>
+              <span id="camera-status-text">Camera offline</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel world-panel">
+          <div class="panel-head">
+            <div>
+              <h2>Combat World</h2>
+              <p>Realtime 3D combat space driven by player posture and SNSX Game AI.</p>
+            </div>
+          </div>
+          <div class="stage-frame world-frame">
+            <canvas id="world-canvas"></canvas>
+          </div>
+        </section>
+      </main>
+
+      <section class="telemetry-grid">
+        <article class="panel card">
+          <h3>Player State</h3>
+          <pre id="player-output">Waiting for runtime.</pre>
+        </article>
+        <article class="panel card">
+          <h3>NPC Director</h3>
+          <pre id="npc-output">Waiting for runtime.</pre>
+        </article>
+        <article class="panel card">
+          <h3>Diagnostics</h3>
+          <pre id="diagnostics-output">Waiting for runtime.</pre>
+        </article>
+        <article class="panel card">
+          <h3>Calibration Profile</h3>
+          <pre id="calibration-output">No profile captured.</pre>
+        </article>
+      </section>
+    </div>
+
+    <script type="module" src="/src/app/main.js"></script>
+  </body>
+</html>

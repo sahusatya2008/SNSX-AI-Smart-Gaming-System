@@ -1,0 +1,185 @@
+:root {
+  --bg: #070f14;
+  --panel: rgba(9, 22, 30, 0.82);
+  --panel-border: rgba(116, 191, 255, 0.18);
+  --copy: #edf9ff;
+  --muted: #9dc3cf;
+  --accent: #7cf7de;
+  --accent-strong: #f6c65b;
+  --danger: #ff7b81;
+  --grid: rgba(124, 247, 222, 0.12);
+  --shadow: 0 28px 80px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  color: var(--copy);
+  background:
+    radial-gradient(circle at top left, rgba(246, 198, 91, 0.14), transparent 28%),
+    radial-gradient(circle at top right, rgba(124, 247, 222, 0.16), transparent 26%),
+    linear-gradient(180deg, #071017 0%, #08171f 52%, #050b10 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+  opacity: 0.35;
+}
+
+.app-shell {
+  width: min(1400px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 28px 0 40px;
+}
+
+.hero-panel,
+.card,
+.stage-panel {
+  backdrop-filter: blur(18px);
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  box-shadow: var(--shadow);
+}
+
+.hero-panel {
+  padding: 24px;
+  border-radius: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.74rem;
+}
+
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 4vw, 4.6rem);
+  line-height: 0.94;
+}
+
+.lead {
+  max-width: 60ch;
+  color: var(--muted);
+  font-size: 1.06rem;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin: 18px 0 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), #7db4ff);
+  color: #041017;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--copy);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.status-line {
+  margin: 0;
+  color: var(--accent-strong);
+}
+
+.stage-panel {
+  margin-top: 22px;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.camera-stack {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, rgba(124, 247, 222, 0.08), rgba(125, 180, 255, 0.1));
+}
+
+video,
+canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#camera {
+  filter: saturate(1.08) contrast(1.06);
+  transform: scaleX(-1);
+}
+
+#overlay {
+  pointer-events: none;
+}
+
+.telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.card {
+  border-radius: 24px;
+  padding: 18px;
+}
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+
+pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .telemetry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .app-shell {
+    width: min(100vw - 20px, 1400px);
+    padding-top: 16px;
+  }
+
+  .hero-panel {
+    border-radius: 22px;
+  }
+
+  .stage-panel {
+    border-radius: 24px;
+  }
+}

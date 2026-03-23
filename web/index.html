@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SNSX-IMMERSIVE-X</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-panel">
+        <p class="eyebrow">SNSX AI Controlled Real-Time Motion Combat &amp; Survival Engine</p>
+        <h1>SNSX-IMMERSIVE-X</h1>
+        <p class="lead">
+          Camera-driven full-body input, stable landmark overlays, adaptive AI opponents,
+          and a single-player world that responds to your motion in real time.
+        </p>
+        <div class="actions">
+          <button id="start-button">Start Camera</button>
+          <button id="stop-button" class="secondary">Stop</button>
+        </div>
+        <p id="status-line" class="status-line">Waiting for camera session.</p>
+      </section>
+
+      <section class="stage-panel">
+        <div class="camera-stack">
+          <video id="camera" playsinline muted></video>
+          <canvas id="overlay"></canvas>
+        </div>
+      </section>
+
+      <section class="telemetry-grid">
+        <article class="card">
+          <h2>Detected Actions</h2>
+          <pre id="actions-output">No actions yet.</pre>
+        </article>
+        <article class="card">
+          <h2>Rendering Profile</h2>
+          <pre id="render-output">No profile selected yet.</pre>
+        </article>
+        <article class="card">
+          <h2>AI Director</h2>
+          <pre id="ai-output">No NPC commands yet.</pre>
+        </article>
+        <article class="card">
+          <h2>Diagnostics</h2>
+          <pre id="diagnostics-output">No diagnostics yet.</pre>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
